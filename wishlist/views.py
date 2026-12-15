@@ -1,6 +1,7 @@
 
 from django.shortcuts import render, redirect, get_object_or_404
 from catalog.models import Product
+from django.views.decorators.http import require_POST
 
 
 def wishlist_view(request):
@@ -11,7 +12,7 @@ def wishlist_view(request):
         'products': products
     })
 
-
+@require_POST
 def wishlist_add(request, pk):
     product = get_object_or_404(Product, pk=pk)
 

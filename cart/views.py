@@ -1,8 +1,9 @@
 
 from django.shortcuts import render, redirect, get_object_or_404
 from catalog.models import Product
+from django.views.decorators.http import require_POST
 
-
+@require_POST
 def add_to_cart(request, pk):
     product = get_object_or_404(Product, pk=pk)
     cart = request.session.get('cart', {})

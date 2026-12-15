@@ -98,8 +98,13 @@ def checkout(request):
     'default_email': request.user.email,
 })
 
+  @login_required
 def order_success(request, pk):
-    order = get_object_or_404(Order, pk=pk)
+    order = get_object_or_404(
+        Order,
+        pk=pk,
+        user=request.user
+    )
 
     return render(request, 'orders/order_success.html', {
         'order': order,

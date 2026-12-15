@@ -78,9 +78,12 @@
             <p class="price">₹{{ product.price }}</p>
             <p>Category: {{ product.category }}</p>
             <p>Available stock: {{ product.stock }}</p>
-            <a href="{% url 'add_to_cart' product.pk %}" class="cart-btn">
-    🛒 Add to Cart
-</a>
+              <form method="post" action="{% url 'add_to_cart' product.pk %}">
+    {% csrf_token %}
+    <button type="submit" class="cart-btn">
+        🛒 Add to Cart
+    </button>
+</form>
         </div>
     </div>
 </body>
