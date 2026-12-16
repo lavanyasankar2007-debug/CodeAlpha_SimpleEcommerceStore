@@ -98,7 +98,7 @@ def checkout(request):
     'default_email': request.user.email,
 })
 
-  @login_required
+@login_required
 def order_success(request, pk):
     order = get_object_or_404(
         Order,
