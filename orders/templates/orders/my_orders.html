@@ -85,6 +85,9 @@
             <p class="total">
                 Total: ₹{{ order.total_amount }}
             </p>
+            <a href="{% url 'order_success' order.pk %}" class="back">
+                 View Order Details →
+            </a>
         </div>
     {% empty %}
         <div class="empty">

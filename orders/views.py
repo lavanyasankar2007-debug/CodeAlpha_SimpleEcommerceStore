@@ -21,7 +21,27 @@ def checkout(request):
     total = 0
 
     for product_id, quantity in cart.items():
+        try:
+            quantity = int(quantity)
+        except (TypeError, ValueError):
+            messages.error(request, 'Invalid cart quantity. Please review your cart.')
+            request.session['cart'] = {}
+            return redirect('cart_view')
+
+        if quantity <= 0:
+            messages.error(request, 'Invalid cart quantity. Please review your cart.')
+            request.session['cart'] = {}
+            return redirect('cart_view')
+
         product = get_object_or_404(Product, pk=product_id)
+
+        if quantity > product.stock:
+            messages.error(
+                request,
+                f'Only {product.stock} items available for {product.name}.'
+            )
+            return redirect('cart_view')
+
         subtotal = product.price * quantity
         total += subtotal
 
@@ -82,6 +102,7 @@ def checkout(request):
 
                 product.stock -= item['quantity']
                 product.save()
+
         profile.phone = phone
         profile.address = address
         profile.city = city
@@ -90,13 +111,14 @@ def checkout(request):
 
         request.session['cart'] = {}
         return redirect('order_success', pk=order.pk)
+
     return render(request, 'orders/checkout.html', {
-    'items': items,
-    'total': total,
-    'profile': profile,
-    'default_name': request.user.get_full_name() or request.user.username,
-    'default_email': request.user.email,
-})
+        'items': items,
+        'total': total,
+        'profile': profile,
+        'default_name': request.user.get_full_name() or request.user.username,
+        'default_email': request.user.email,
+    })
 
 @login_required
 def order_success(request, pk):
