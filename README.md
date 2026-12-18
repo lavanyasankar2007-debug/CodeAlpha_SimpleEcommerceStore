@@ -1,8 +1,8 @@
 
-# GUVENTRA 🛍️
+# LAVENCART 🛍️
 ### Your World of Wonderful Finds
 
-GUVENTRA is a Django-based e-commerce web application that provides users with a convenient online shopping experience. It includes product browsing, category filtering, search, cart management, wishlist, user authentication, and order tracking.
+LAVENCART is a Django-based e-commerce web application that provides users with a convenient online shopping experience. It includes product browsing, category filtering, search, cart management, wishlist, user authentication, and order tracking.
 
 ## ✨ Features
 
@@ -92,7 +92,7 @@ http://127.0.0.1:8000/
 
 ## 🔗 API Integration
 
-GUVENTRA uses the DummyJSON Products API to import sample product information, including product names, descriptions, prices, categories, and images.
+LAVENCART uses the DummyJSON Products API to import sample product information, including product names, descriptions, prices, categories, and images.
 
 API: https://dummyjson.com/products
 
@@ -108,11 +108,11 @@ Imported prices are converted to INR using a demonstration conversion rate.
 
 ## 👩‍💻 Project Information
 
-**Project Name:** GUVENTRA  
+**Project Name:** LAVENCART  
 **Internship:** CodeAlpha Full Stack Development Internship  
 **Project Type:** E-Commerce Web Application  
 **Status:** Development completed; local testing passed.
 
 ---
 
-*GUVENTRA – Your World of Wonderful Finds.*
+*LAVENCART – Your World of Wonderful Finds.*
