@@ -31,7 +31,7 @@ LAVENCART is a Django-based e-commerce web application that provides users with 
 ## 📂 Project Structure
 
 ```text
-CodeAlpha_Ecommerce/
+CodeAlpha_SimpleEcommerceStore/
 │
 ├── ecommerce/
 ├── core/
@@ -50,8 +50,8 @@ CodeAlpha_Ecommerce/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd CodeAlpha_Ecommerce
+git clone https://github.com/lavanyasankar2007-debug/CodeAlpha_SimpleEcommerceStore.git
+cd CodeAlpha_SimpleEcommerceStore
 ```
 
 ### 2. Create a virtual environment
@@ -111,7 +111,7 @@ Imported prices are converted to INR using a demonstration conversion rate.
 **Project Name:** LAVENCART  
 **Internship:** CodeAlpha Full Stack Development Internship  
 **Project Type:** E-Commerce Web Application  
-**Status:** Development completed; local testing passed.
+**Status:** Development completed; tested locally.
 
 ---
 
