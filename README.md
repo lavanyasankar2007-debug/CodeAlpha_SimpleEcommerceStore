@@ -89,12 +89,16 @@ python manage.py migrate
 
 ```bash
 python manage.py import_products
+```
+
+This command imports sample product information from the DummyJSON API into the database.
 
 ### 7. Start the Development Server
 
 ```bash
 python manage.py runserver
 ```
+
 
 Open the application in your browser:
 
