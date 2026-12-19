@@ -1,23 +1,22 @@
-
-# LAVENCART 🛍️
+# LAVENCART
 ### Your World of Wonderful Finds
 
-LAVENCART is a Django-based e-commerce web application that provides users with a convenient online shopping experience. It includes product browsing, category filtering, search, cart management, wishlist, user authentication, and order tracking.
+LAVENCART is a Django-based e-commerce web application designed to provide users with a convenient and user-friendly online shopping experience. It offers product browsing, category-based filtering, search functionality, shopping cart management, wishlists, secure user authentication, and order tracking.
 
-## ✨ Features
+## Features
 
 - **User Authentication:** User registration, login, and logout.
 - **Product Catalogue:** Browse products across multiple categories.
-- **Search & Filter:** Search products and filter by category.
+- **Search and Filter:** Search for products and filter them by category.
 - **Shopping Cart:** Add products, update quantities, and remove items.
 - **Wishlist:** Save and manage favourite products.
 - **Checkout:** Enter delivery details and place orders.
 - **Stock Management:** Automatically update product stock after successful orders.
 - **My Account:** View and update profile information.
-- **My Orders:** View order history and order details.
-- **Product API Integration:** Import sample product data from DummyJSON.
+- **My Orders:** View order history and individual order details.
+- **Product API Integration:** Import sample product data from the DummyJSON API.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Django
@@ -26,9 +25,9 @@ LAVENCART is a Django-based e-commerce web application that provides users with 
 - SQLite
 - Requests
 - DummyJSON API
-- Git & GitHub
+- Git and GitHub
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 CodeAlpha_SimpleEcommerceStore/
@@ -45,73 +44,73 @@ CodeAlpha_SimpleEcommerceStore/
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/lavanyasankar2007-debug/CodeAlpha_SimpleEcommerceStore.git
 cd CodeAlpha_SimpleEcommerceStore
 ```
 
-### 2. Create a virtual environment
+### 2. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 3. Activate the virtual environment
+### 3. Activate the Virtual Environment
 
-**Windows PowerShell:**
+For Windows PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 4. Install dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Apply database migrations
+### 5. Apply Database Migrations
 
 ```bash
 python manage.py migrate
 ```
 
-### 6. Run the development server
+### 6. Start the Development Server
 
 ```bash
 python manage.py runserver
 ```
 
-Open the following URL in your browser:
+Open the application in your browser:
 
 http://127.0.0.1:8000/
 
-## 🔗 API Integration
+## API Integration
 
-LAVENCART uses the DummyJSON Products API to import sample product information, including product names, descriptions, prices, categories, and images.
+LAVENCART integrates the DummyJSON Products API to import sample product information, including product names, descriptions, prices, categories, and images.
 
-API: https://dummyjson.com/products
+**API Endpoint:** https://dummyjson.com/products
 
 Imported prices are converted to INR using a demonstration conversion rate.
 
-## 🔐 Security
+## Security
 
 - Django authentication for user accounts.
-- CSRF protection for POST forms.
+- CSRF protection for POST requests.
 - Login protection for account and order pages.
 - Users can access only their own order details.
 - Server-side cart quantity and stock validation.
 
-## 👩‍💻 Project Information
+## Project Information
 
 **Project Name:** LAVENCART  
 **Internship:** CodeAlpha Full Stack Development Internship  
 **Project Type:** E-Commerce Web Application  
-**Status:** Development completed; tested locally.
+**Status:** Completed and tested locally
 
 ---
 
