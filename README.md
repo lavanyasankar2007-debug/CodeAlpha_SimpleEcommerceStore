@@ -61,12 +61,19 @@ python -m venv .venv
 
 ### 3. Activate the Virtual Environment
 
-For Windows PowerShell:
+**Windows PowerShell:**
+
+If PowerShell blocks script execution, run this command first. It applies only to the current terminal session.
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+Then activate the virtual environment:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
-
 ### 4. Install Dependencies
 
 ```bash
