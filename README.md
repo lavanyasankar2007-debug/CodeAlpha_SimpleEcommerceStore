@@ -85,8 +85,12 @@ pip install -r requirements.txt
 ```bash
 python manage.py migrate
 ```
+### 6. Import Sample Products
 
-### 6. Start the Development Server
+```bash
+python manage.py import_products
+
+### 7. Start the Development Server
 
 ```bash
 python manage.py runserver
